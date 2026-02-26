@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book an Appointment | Bark & Bubbles</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="paw.webp" alt="Logo" class="nav-logo">
+                <span class="brand-text ms-2">Bark &amp; Bubbles</span>
+            </a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="team.html">Our Team</a>
+                <a class="nav-link" href="about.html">Services</a>
+                <a class="nav-link" href="work.html">Location</a>
+                <a class="nav-link" href="work.html">Book with us!</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <header class="text-center py-5" style="background-color: #d6ebf3;">
+        <div class="container">
+            <h1>Book with us!</h1>
+        </div>
+    </header>
+
+    <main class="py-5" style="background-color: #f0f0f0;">
+        <div class="container">
+            <h2 class="mb-4">Book an appointment!</h2>
+            
+            <div class="row">
+                <!-- Booking Form -->
+                <div class="col-lg-7">
+                    <form class="booking-form">
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Service</label>
+                            <select class="form-select" required>
+                                <option>Select a service</option>
+                                <option>Full groom</option>
+                                <option>Bath & Undercoat</option>
+                                <option>Bath & Brush</option>
+                                <option>Bath & Tidy</option>
+                                <option>Nail Trim & Grind</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Groomer</label>
+                            <select class="form-select" required>
+                                <option>Select a groomer</option>
+                                <option>Emma - Senior Groomer</option>
+                                <option>Lucas - Groomer</option>
+                                <option>Ava - Creative Groomer</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Dog's breed</label>
+                            <input type="tel" class="form-control" placeholder="ex: Golden Retriever" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Dog's weight (kg)</label>
+                            <select class="form-select" required>
+                                <option>Selectionner l'intervalle de poids</option>
+                                <option>XS: under 12lbs</option>
+                                <option>S: 12-20 lbs</option>
+                                <option>M: 21-40 lbs</option>
+                                <option>L: 41-90 lbs</option>
+                                <option>XL: 91+ lbs</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Date</label>
+                            <input type="date" class="form-control" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Time</label>
+                            <select class="form-select" required>
+                                <option>Select a time</option>
+                                <option>Flexible availability</option>
+                                <option>8:00 AM</option>
+                                <option>9:00 AM</option>
+                                <option>10:00 AM</option>
+                                <option>11:00 AM</option>
+                                <option>12:00 PM</option>
+                                <option>1:00 PM</option>
+                                <option>2:00 PM</option>
+                                <option>3:00 PM</option>
+                                <option>4:00 PM</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Phone</label>
+                            <input type="tel" class="form-control" placeholder="XXX-XXX-XXXX" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Email</label>
+                            <input type="email" class="form-control" placeholder="enter e-mail here" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Notes</label>
+                            <input type="tel" class="form-control" placeholder="Leave any questions, comments or specifications for the service" required>
+                        </div>
+
+                        <a href="confirmation.html" class="btn btn-secondary btn-lg">Soumettre</a>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-5 ps-lg-4">
+                    <div class="booking-info p-4" style="background-color: #e0e0e0; border-radius: 8px;">
+                        <h4 class="mb-3">Contact Info</h4>
+                        <p class="mb-2"><strong>Phone:</strong> (613)-482-9471</p>
+                        <p class="mb-3"><strong>E-mail:</strong> company@barkandbubbles-grooming.com</p>
+                        <p class="mb-3"><strong>Location:</strong> 128 Willowtail Avenue, ON, Ottawa</p>
+                        <a class="btn btn-secondary" href="location.html">See location on maps</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="py-5" style="background-color: #999999; color: white;">
+        <div class="container text-center">
+            <div class="row align-items-center">
+                <div class="col-md-3">
+                    <img src="paw.webp" alt="Logo" class="nav-logo" style="width: 100px; height: 100px;">
+                </div>
+                <div class="col-md-9">
+                    <h3>We are open everyday of the week!</h3>
+                    <p class="mb-0">Book your appointment now!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="bottom-bar">Bark and Bubbles - 2026</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
+</body>
+</html>
